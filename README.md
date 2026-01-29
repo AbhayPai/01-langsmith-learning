@@ -3,20 +3,39 @@
 
 ## Key Takeaways
 1. [State](https://docs.langchain.com/oss/python/langgraph/graph-api#state)
-2. [Nodes](https://docs.langchain.com/oss/python/langgraph/graph-api#nodes)
-3. [Edges](https://docs.langchain.com/oss/python/langgraph/graph-api#edges)
-4. [Conditional Edges](https://docs.langchain.com/oss/python/langgraph/graph-api#conditional-edges)
-5. [Invocation](https://reference.langchain.com/python/langchain_core/runnables/?h=runnables)
-6. [chat messages](https://docs.langchain.com/oss/python/langchain/messages)
-7. [chat models](https://docs.langchain.com/oss/python/integrations/chat)
-8. [Binding tools](https://docs.langchain.com/oss/python/langchain/models#tool-calling)
-9. [Executing tool calls](https://docs.langchain.com/oss/python/langchain/models#tool-execution-loop)
-10. [Tool Node](https://reference.langchain.com/python/langgraph/agents/#langgraph.prebuilt.tool_node.ToolNode)
-11. [Tool Condition](https://reference.langchain.com/python/langgraph/agents/#langgraph.prebuilt.tool_node.tools_condition)
-12. [Planing for agents](https://www.blog.langchain.com/planning-for-agents/)
-13. [Tracing](https://docs.langchain.com/langsmith/observability-concepts)
-14. [ReAct: Synergizing Reasoning and Acting in Language Models](https://react-lm.github.io/)
-15. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence)
+2. [Private State](https://docs.langchain.com/oss/python/langgraph/use-graph-api#pass-private-state-between-nodes)
+3. [Nodes](https://docs.langchain.com/oss/python/langgraph/graph-api#nodes)
+4. [Edges](https://docs.langchain.com/oss/python/langgraph/graph-api#edges)
+5. [Conditional Edges](https://docs.langchain.com/oss/python/langgraph/graph-api#conditional-edges)
+6. [Invocation](https://reference.langchain.com/python/langchain_core/runnables/?h=runnables)
+7. [Chat messages](https://docs.langchain.com/oss/python/langchain/messages)
+8. [Remove messages](https://docs.langchain.com/oss/python/langgraph/add-memory#delete-messages)
+9. [Trim messages](https://docs.langchain.com/oss/python/langgraph/add-memory#trim-messages)
+10. [Chat models](https://docs.langchain.com/oss/python/integrations/chat)
+11. [Binding tools](https://docs.langchain.com/oss/python/langchain/models#tool-calling)
+12. [Executing tool calls](https://docs.langchain.com/oss/python/langchain/models#tool-execution-loop)
+13. [Tool Node](https://reference.langchain.com/python/langgraph/agents/#langgraph.prebuilt.tool_node.ToolNode)
+14. [Tool Condition](https://reference.langchain.com/python/langgraph/agents/#langgraph.prebuilt.tool_node.tools_condition)
+15. [Planing for agents](https://www.blog.langchain.com/planning-for-agents/)
+16. [Tracing](https://docs.langchain.com/langsmith/observability-concepts)
+17. [ReAct: Synergizing Reasoning and Acting in Language Models](https://react-lm.github.io/)
+18. [Persistence](https://docs.langchain.com/oss/python/langgraph/persistence)
+19. [Dataclass](https://docs.python.org/3/library/dataclasses.html)
+20. [Pydantic](https://docs.pydantic.dev/latest/api/base_model/)
+21. [Reducers](https://docs.langchain.com/oss/python/langgraph/graph-api/#reducers)
+
+
+## Understanding
+1. Node: A point that represents an entity.
+2. Edge: A connection between two nodes.
+3. State: The current condition of a node or edge
+4. To define structured data, you can use state and following state can be used:
+   1. TypedDict: A type hint that describes the shape of a dictionary (for static type checking only)
+   2. Dataclass: A lightweight class for storing data with auto-generated methods (runtime, no validation)
+   3. Pydantic: A data model that validates and parses data at runtime using Python type hints.
+5. Use Reducers or Custom Reducers when simultaneous updates needs to happen in parallel
+6. Chat message contents can be removed, add, rewrite trimmed or filtered to restrict total number of usages for a tokens in chat models.
+
 
 ## Prerequisite for this project
 1. Python 3.11
