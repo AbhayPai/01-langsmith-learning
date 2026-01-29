@@ -1,4 +1,4 @@
-# Chain Graph
+# Router Graph
 
 ![router-graph.png](./router-graph.png)
 

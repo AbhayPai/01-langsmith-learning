@@ -23,6 +23,11 @@
 19. [Dataclass](https://docs.python.org/3/library/dataclasses.html)
 20. [Pydantic](https://docs.pydantic.dev/latest/api/base_model/)
 21. [Reducers](https://docs.langchain.com/oss/python/langgraph/graph-api/#reducers)
+22. [Map Reduce](https://docs.langchain.com/oss/python/langgraph/use-graph-api#map-reduce-and-the-send-api)
+23. [Streaming](https://docs.langchain.com/oss/python/langgraph/streaming)
+24. [Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts#debugging-with-interrupts)
+25. [Time travel](https://docs.langchain.com/oss/python/langgraph/use-time-travel)
+26. [Sub Graph](https://docs.langchain.com/oss/python/langgraph/use-subgraphs)
 
 
 ## Understanding
@@ -35,6 +40,7 @@
    3. Pydantic: A data model that validates and parses data at runtime using Python type hints.
 5. Use Reducers or Custom Reducers when simultaneous updates needs to happen in parallel
 6. Chat message contents can be removed, add, rewrite trimmed or filtered to restrict total number of usages for a tokens in chat models.
+7. Using breakpoint in streaming messages or in between nodes or tool calls
 
 
 ## Prerequisite for this project
